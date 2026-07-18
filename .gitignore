@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+module1_weather/chunks/
+module1_weather/index.json
+.DS_Store
