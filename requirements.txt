@@ -1,5 +1,4 @@
-groq>=0.9
 requests>=2.31
-numpy>=1.26
-sentence-transformers>=2.7
+python-dotenv>=1.0
 tiktoken>=0.7
+sentence-transformers>=3.0
